@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; max-width: 480px; margin: 30px auto; padding: 0 15px; }
+h2 { color: #04aaa5; }
+label { display: block; margin-top: 8px; font-size: 0.9rem; color: #555; }
+input, button { padding: 8px; font-size: 1rem; margin: 4px 0; }
+button { background: #0db2bb; color: #fff; border: 0; border-radius: 5px; cursor: pointer; }
+pre { background: #f1f1f1; padding: 12px; border-radius: 6px; line-height: 1.6; overflow-x: auto; }
